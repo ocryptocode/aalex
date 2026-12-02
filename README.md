@@ -1,7 +1,7 @@
 # aalex
 
 
-##  Complete System Features
+## 
 - Google Speech Recognition for accurate voice commands
 
 - Natural voice synthesis with male voice preference
