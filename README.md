@@ -1,14 +1,5 @@
 # aalex
 
-- Google Speech Recognition for accurate voice commands
-
-- Natural voice synthesis with male voice preference
-
-- System control (volume, brightness, screenshots, system info)
-
-- Application launcher and web search integration
-
-
 
 ### 🖥️ GUI Interface (aalex_gui.py) - Ironman style
 - **Always-on-top overlay** in top-left corner
