@@ -1,7 +1,7 @@
 # aalex
 
 
-### 🖥️ GUI Interface (aalex_gui.py) - Ironman style
+###  GUI Interface (aalex_gui.py) - Ironman style
 - **Always-on-top overlay** in top-left corner
 - **Notes system** for quick note-taking
 - **Code snippets** storage and management
@@ -12,7 +12,7 @@
 - **Transparency controls** and customization
 - **Auto-save** functionality
 
-### 🌐 AALEX Browser (nexus) (aalex_browser.py)
+###  AALEX Browser (nexus) (aalex_browser.py)
 - **Integrated browser** for social media management
 - **AI tools** quick access (ChatGPT, Claude, Perplexity, etc.)
 - **Social media** management (Twitter, LinkedIn, Facebook, etc.)
