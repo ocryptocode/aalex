@@ -1,7 +1,7 @@
 # aalex
 
 
-###  GUI Interface (aalex_gui.py) - Ironman style
+###  
 - **Always-on-top overlay** in top-left corner
 - **Notes system** for quick note-taking
 - **Code snippets** storage and management
