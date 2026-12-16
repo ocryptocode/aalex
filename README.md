@@ -1,16 +1,4 @@
-# aalex
-
-
-###  
-- **Always-on-top overlay** in top-left corner
-- **Notes system** for quick note-taking
-- **Code snippets** storage and management
-- **Screen analysis** and monitoring
-
-- **ChatGPT integration** for AI responses
-- **Social media management** with quick access
-- **Transparency controls** and customization
-- **Auto-save** functionality
+# AALEX
 
 ###  AALEX Browser (nexus) (aalex_browser.py)
 - **Integrated browser** for social media management
