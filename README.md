@@ -1,5 +1,4 @@
 # AALEX
-
 ###  AALEX Browser (nexus) (aalex_browser.py)
 - **Integrated browser** for social media management
 - **AI tools** quick access (ChatGPT, Claude, Perplexity, etc.)
@@ -7,7 +6,6 @@
 - **News feed** integration
 - **Developer tools** access
 - **Web content** management
-
 ### notes and launchpads
 
 ### generative ai
